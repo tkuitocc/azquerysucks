@@ -9147,7 +9147,7 @@
     "code": "T1208",
     "major": null,
     "term_order": "0",
-    "class": "C",
+    "class": "B",
     "group_div": null,
     "required": "必",
     "credits": 2,
@@ -10192,7 +10192,7 @@
     "required": "必",
     "credits": 2,
     "group": "U",
-    "title": "生活中的化學",
+    "title": "生活中的化學 台北校園上課",
     "cap": 60,
     "teacher": "丁北辰",
     "times": [
@@ -19902,7 +19902,7 @@
     "group": "A",
     "title": "數位金融創新 榮譽學程進階專業課程，限符合資格者修習",
     "cap": "",
-    "teacher": "張瑄凌",
+    "teacher": "待聘專任",
     "times": [
       "三 / 6,7 / B 115"
     ]
@@ -21748,7 +21748,7 @@
     "cap": 60,
     "teacher": "吳嵐婷",
     "times": [
-      "一 / 6,7 / ED 201"
+      "一 / 8,9 / ED 201"
     ]
   },
   {
@@ -21989,26 +21989,6 @@
     "teacher": "陳淑玲",
     "times": [
       "二 / 3,4 / ED 305"
-    ]
-  },
-  {
-    "source": "D02.htm",
-    "dept_block": "TDQBB.中學教育學程 SECONDARY TEACHER EDUCATION PROGRAM",
-    "grade": "2",
-    "seq": "0253",
-    "code": "D0762",
-    "major": null,
-    "term_order": "0",
-    "class": "A",
-    "group_div": null,
-    "required": "選",
-    "credits": 2,
-    "group": "",
-    "title": "戶外教育專題",
-    "cap": 60,
-    "teacher": "江豐星",
-    "times": [
-      "日 / 1,2 / ED 201"
     ]
   },
   {
@@ -24276,7 +24256,7 @@
     "required": "必",
     "credits": 3,
     "group": "",
-    "title": "物件導向程式設計 境外生 ◇全英語授課",
+    "title": "物件導向程式設計 本地生(含僑生) ◇全英語授課",
     "cap": 70,
     "teacher": "黃煌文",
     "times": [
@@ -24297,7 +24277,7 @@
     "required": "必",
     "credits": 3,
     "group": "",
-    "title": "物件導向程式設計 ◇全英語授課",
+    "title": "物件導向程式設計 境外生 ◇全英語授課",
     "cap": 70,
     "teacher": "陳家楨",
     "times": [
@@ -24480,7 +24460,7 @@
     "required": "必",
     "credits": 3,
     "group": "",
-    "title": "開源軟體實務 ◇全英語授課",
+    "title": "開源軟體實務 本地生(含僑生) ◇全英語授課",
     "cap": 70,
     "teacher": "張峯誠",
     "times": [
@@ -24501,7 +24481,7 @@
     "required": "必",
     "credits": 3,
     "group": "",
-    "title": "開源軟體實務 ◇全英語授課",
+    "title": "開源軟體實務 境外生 ◇全英語授課",
     "cap": 70,
     "teacher": "楊博宏",
     "times": [
@@ -27300,7 +27280,7 @@
     "group": "",
     "title": "財金專業書報導讀 ◇全英語授課",
     "cap": 60,
-    "teacher": "張瑄凌",
+    "teacher": "待聘",
     "times": [
       "五 / 4,5 / B 706"
     ]
@@ -27547,7 +27527,7 @@
     "group": "",
     "title": "財務工程 ◇全英語授課",
     "cap": 60,
-    "teacher": "張瑄凌",
+    "teacher": "待聘",
     "times": [
       "四 / 8,9 / B 1012",
       "五 / 9 / B 1012"
@@ -36493,6 +36473,26 @@
     "source": "TABXB.htm",
     "dept_block": "TABXB.資圖系（日） DEPARTMENT OF INFORMATION AND LIBRARY SCIENCE",
     "grade": "1",
+    "seq": "3162",
+    "code": "E1039",
+    "major": null,
+    "term_order": "0",
+    "class": "P",
+    "group_div": null,
+    "required": "選",
+    "credits": 2,
+    "group": "",
+    "title": "網路概論 限本系生",
+    "cap": 175,
+    "teacher": "",
+    "times": [
+      "/ /"
+    ]
+  },
+  {
+    "source": "TABXB.htm",
+    "dept_block": "TABXB.資圖系（日） DEPARTMENT OF INFORMATION AND LIBRARY SCIENCE",
+    "grade": "1",
     "seq": "0018",
     "code": "T9607",
     "major": null,
@@ -36587,6 +36587,26 @@
     "teacher": "牛惠曼",
     "times": [
       "二 / 8,9,10 / B 206"
+    ]
+  },
+  {
+    "source": "TABXB.htm",
+    "dept_block": "TABXB.資圖系（日） DEPARTMENT OF INFORMATION AND LIBRARY SCIENCE",
+    "grade": "2",
+    "seq": "3163",
+    "code": "A2595",
+    "major": null,
+    "term_order": "0",
+    "class": "P",
+    "group_div": null,
+    "required": "選",
+    "credits": 2,
+    "group": "",
+    "title": "創新出版產業概論",
+    "cap": 175,
+    "teacher": "",
+    "times": [
+      "/ /"
     ]
   },
   {
@@ -36827,6 +36847,26 @@
     "teacher": "賴玲玲",
     "times": [
       "四 / 6,7 / B 206"
+    ]
+  },
+  {
+    "source": "TABXB.htm",
+    "dept_block": "TABXB.資圖系（日） DEPARTMENT OF INFORMATION AND LIBRARY SCIENCE",
+    "grade": "3",
+    "seq": "3164",
+    "code": "A1816",
+    "major": null,
+    "term_order": "0",
+    "class": "P",
+    "group_div": null,
+    "required": "選",
+    "credits": 2,
+    "group": "",
+    "title": "兒童圖書館 限本系生",
+    "cap": 175,
+    "teacher": "",
+    "times": [
+      "/ /"
     ]
   },
   {
@@ -37107,6 +37147,26 @@
     "teacher": "王翊宇",
     "times": [
       "四 / 6,7 / L 507"
+    ]
+  },
+  {
+    "source": "TABXB.htm",
+    "dept_block": "TABXB.資圖系（日） DEPARTMENT OF INFORMATION AND LIBRARY SCIENCE",
+    "grade": "4",
+    "seq": "3165",
+    "code": "A3150",
+    "major": null,
+    "term_order": "0",
+    "class": "P",
+    "group_div": null,
+    "required": "選",
+    "credits": 2,
+    "group": "",
+    "title": "數位資訊保存",
+    "cap": 175,
+    "teacher": "",
+    "times": [
+      "/ /"
     ]
   },
   {
@@ -40913,26 +40973,6 @@
     "teacher": "朱庭逸",
     "times": [
       "三 / 8,9,10 / ED 404"
-    ]
-  },
-  {
-    "source": "TDJBM.htm",
-    "dept_block": "TDJBM.教設系課程碩班 MASTER’S PROGRAM IN CURRICULUM AND INSTRUCTION, DEPARTMENT OF EDUCATION AND FUTURES DESIGN",
-    "grade": "1",
-    "seq": "8053",
-    "code": "D0921",
-    "major": null,
-    "term_order": "0",
-    "class": "A",
-    "group_div": null,
-    "required": "選",
-    "credits": 3,
-    "group": "",
-    "title": "社會情緒學習課程方案研究",
-    "cap": "",
-    "teacher": "林怡君",
-    "times": [
-      "二 / 8,9,10 / ED 501"
     ]
   },
   {
@@ -69382,26 +69422,6 @@
     "source": "TLAXB.htm",
     "dept_block": "TLAXB.會計系（日） DEPARTMENT OF ACCOUNTING",
     "grade": "2",
-    "seq": "1875",
-    "code": "M1957",
-    "major": null,
-    "term_order": "0",
-    "class": "P",
-    "group_div": null,
-    "required": "選",
-    "credits": 2,
-    "group": "",
-    "title": "金融實務",
-    "cap": 120,
-    "teacher": "葉念祖",
-    "times": [
-      "五 / 6,7 / B 119"
-    ]
-  },
-  {
-    "source": "TLAXB.htm",
-    "dept_block": "TLAXB.會計系（日） DEPARTMENT OF ACCOUNTING",
-    "grade": "2",
     "seq": "1876",
     "code": "M2007",
     "major": null,
@@ -72781,7 +72801,7 @@
     "group": "",
     "title": "ＡＩ與金融科技",
     "cap": 120,
-    "teacher": "張瑄凌",
+    "teacher": "待聘",
     "times": [
       "四 / 3,4 / B 509"
     ]
@@ -80114,7 +80134,7 @@
     "term_order": "0",
     "class": "P",
     "group_div": null,
-    "required": "必",
+    "required": "選",
     "credits": 3,
     "group": "",
     "title": "資訊安全概論",
@@ -88814,8 +88834,8 @@
     "cap": 175,
     "teacher": "",
     "times": [
-      "/ /",
-      "/ /"
+      "三 / 2 / S 102",
+      "四 / 8,9 / S 103"
     ]
   },
   {
@@ -88897,7 +88917,7 @@
     "cap": 175,
     "teacher": "潘志實",
     "times": [
-      "三 / 6 / S 104",
+      "三 / 5 / S 104",
       "四 / 3,4 / S 102"
     ]
   },
@@ -89059,7 +89079,27 @@
     "cap": "",
     "teacher": "黃逸輝",
     "times": [
-      "五 / 6,7,8 / SA 112"
+      "五 / 6,7,8 / SA 111"
+    ]
+  },
+  {
+    "source": "TSNXM.htm",
+    "dept_block": "TSNXM.數學系碩士班 MASTER’S PROGRAM, DEPARTMENT OF APPLIED MATHEMATICS AND DATA SCIENCE",
+    "grade": "1",
+    "seq": "8511",
+    "code": "S1101",
+    "major": null,
+    "term_order": "0",
+    "class": "A",
+    "group_div": null,
+    "required": "選",
+    "credits": 3,
+    "group": "",
+    "title": "臨床試驗統計導論",
+    "cap": "",
+    "teacher": "姜杰",
+    "times": [
+      "一 / 7,8,9 / SA 111"
     ]
   },
   {
@@ -89099,8 +89139,7 @@
     "cap": "",
     "teacher": "",
     "times": [
-      "/ /",
-      "/ /"
+      "三 / 6,7,8 / SA 111"
     ]
   },
   {
@@ -89588,27 +89627,6 @@
     "times": [
       "一 / 3,4 / S 104",
       "三 / 2 / S 104"
-    ]
-  },
-  {
-    "source": "TSPXB.htm",
-    "dept_block": "TSPXB.物理系（日） DEPARTMENT OF PHYSICS",
-    "grade": "2",
-    "seq": "3021",
-    "code": "S0152",
-    "major": null,
-    "term_order": "0",
-    "class": "A",
-    "group_div": null,
-    "required": "必",
-    "credits": 3,
-    "group": "",
-    "title": "物理數學",
-    "cap": 60,
-    "teacher": "",
-    "times": [
-      "/ /",
-      "一 / 9,10 / C 004"
     ]
   },
   {
@@ -93253,7 +93271,7 @@
     "group": "",
     "title": "金融實務暨行銷培訓",
     "cap": 175,
-    "teacher": "吳耀邦",
+    "teacher": "",
     "times": [
       "五 / 6,7 / B 713"
     ]
