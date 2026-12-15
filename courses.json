@@ -576,7 +576,7 @@
     "cap": 69,
     "teacher": "侯如綺",
     "times": [
-      "一 / 6,7 / SG 321"
+      "一 / 6,7 / L 212"
     ]
   },
   {
@@ -756,7 +756,7 @@
     "cap": 69,
     "teacher": "葉夌",
     "times": [
-      "四 / 3,4 / B 607"
+      "四 / 3,4 / T 701"
     ]
   },
   {
@@ -10534,7 +10534,7 @@
     "group": "V",
     "title": "台灣宗教 本科目為通識教育跨領域微學程課程，大學部學生均可選修",
     "cap": 69,
-    "teacher": "待聘",
+    "teacher": "王榮昌",
     "times": [
       "四 / 7,8 / SG 320"
     ]
@@ -10622,6 +10622,26 @@
   },
   {
     "source": "A11.htm",
+    "dept_block": "TNUVB.核心課程Ｖ群－日 PHILOSOPHY AND RELIGION",
+    "grade": "0",
+    "seq": "3169",
+    "code": "T3346",
+    "major": null,
+    "term_order": "0",
+    "class": "A",
+    "group_div": null,
+    "required": "必",
+    "credits": 2,
+    "group": "V",
+    "title": "日本宗教文化 本科目為通識教育跨領域微學程課程，大學部學生均可選修",
+    "cap": 69,
+    "teacher": "",
+    "times": [
+      "/ /"
+    ]
+  },
+  {
+    "source": "A11.htm",
     "dept_block": "TNUVE.核心課程Ｖ群－進 PHILOSOPHY AND RELIGION",
     "grade": "0",
     "seq": "6105",
@@ -10653,7 +10673,7 @@
     "required": "必",
     "credits": 2,
     "group": "W",
-    "title": "正向心理學 本科目為通識教育跨領域微學程課程,大學部學生均可選修",
+    "title": "正向心理學 本科目為通識教育跨領域微學程課程,大學部學生均可選修 ◇遠距非同步課程",
     "cap": 69,
     "teacher": "宋鴻燕",
     "times": [
@@ -10917,7 +10937,7 @@
     "group": "W",
     "title": "心理學導論 本科目為通識教育跨領域微學程課程,大學部學生均可選修",
     "cap": 69,
-    "teacher": "胡延薇",
+    "teacher": "待聘",
     "times": [
       "一 / 9,10 / E 512"
     ]
@@ -10960,6 +10980,26 @@
     "teacher": "鄭素玉",
     "times": [
       "五 / 6,7 / SG 318"
+    ]
+  },
+  {
+    "source": "A12.htm",
+    "dept_block": "TNUWB.核心課程Ｗ群－日 SOCIAL ANALYSIS",
+    "grade": "0",
+    "seq": "3170",
+    "code": "T1832",
+    "major": null,
+    "term_order": "0",
+    "class": "C",
+    "group_div": null,
+    "required": "必",
+    "credits": 2,
+    "group": "W",
+    "title": "社會學導論 本科目為通識教育跨領域微學程課程，大學部學生均可選修",
+    "cap": 69,
+    "teacher": "",
+    "times": [
+      "/ /"
     ]
   },
   {
@@ -17657,7 +17697,7 @@
     "group": "",
     "title": "來學「淡水學」",
     "cap": 175,
-    "teacher": "待聘",
+    "teacher": "吳峻毅",
     "times": [
       "四 / 3,4 / L 201"
     ]
@@ -19140,7 +19180,7 @@
     "cap": 60,
     "teacher": "廖淑娟",
     "times": [
-      "一 / 5 / E 415",
+      "一 / 5 / E 509",
       "四 / 3,4 / B 115"
     ]
   },
@@ -20857,7 +20897,7 @@
     "dept_block": "TGFHB.榮譽進階專業－外 HONORS PROGRAM",
     "grade": "0",
     "seq": "1432",
-    "code": "F1755",
+    "code": "F1631",
     "major": null,
     "term_order": "0",
     "class": "A",
@@ -20865,11 +20905,11 @@
     "required": "必",
     "credits": 2,
     "group": "A",
-    "title": "當代東亞文學短篇小說選讀 榮譽學程進階專業課程，限符合資格者修習 ◇全英語授課",
+    "title": "後殖民短篇小說選讀 榮譽學程進階專業課程，限符合資格者修習 ◇全英語授課",
     "cap": "",
     "teacher": "小澤自然",
     "times": [
-      "二 / 3,4 / B 115"
+      "二 / 3,4 / T 702"
     ]
   },
   {
@@ -21245,8 +21285,8 @@
     "required": "選",
     "credits": 2,
     "group": "",
-    "title": "創意思解 遠距收播中原大學課程，教學計畫表請至遠距中心網頁查詢",
-    "cap": "",
+    "title": "創意思解 遠距收播中原大學課程，教學計畫表請至遠距中心網頁查詢 ◇遠距收播外校課程",
+    "cap": 30,
     "teacher": "廖慶榮",
     "times": [
       "/ /"
@@ -21265,8 +21305,8 @@
     "required": "選",
     "credits": 2,
     "group": "",
-    "title": "愛情關係管理 遠距收播中原大學課程，教學計畫表請至遠距中心網頁查詢",
-    "cap": "",
+    "title": "愛情關係管理 遠距收播中原大學課程，教學計畫表請至遠距中心網頁查詢 ◇遠距收播外校課程",
+    "cap": 30,
     "teacher": "曾陽晴",
     "times": [
       "/ /"
@@ -21285,8 +21325,8 @@
     "required": "選",
     "credits": 1,
     "group": "",
-    "title": "飲食與生醫保健 遠距收播中原大學課程，教學計畫表請至遠距中心網頁查詢",
-    "cap": "",
+    "title": "飲食與生醫保健 遠距收播中原大學課程，教學計畫表請至遠距中心網頁查詢 ◇遠距收播外校課程",
+    "cap": 30,
     "teacher": "蘇正元",
     "times": [
       "/ /"
@@ -24716,6 +24756,26 @@
     "times": [
       "五 / 6,7,8 /",
       "五 / 9,10 /"
+    ]
+  },
+  {
+    "source": "F01.htm",
+    "dept_block": "TEIXM.資工系碩士班 MASTER’S PROGRAM, DEPARTMENT OF COMPUTER SCIENCE AND INFORMATION ENGINEERING",
+    "grade": "1",
+    "seq": "8138",
+    "code": "E4594",
+    "major": null,
+    "term_order": "0",
+    "class": "A",
+    "group_div": null,
+    "required": "選",
+    "credits": 2,
+    "group": "",
+    "title": "智慧感知與電腦視覺 ◇全英語授課",
+    "cap": "",
+    "teacher": "普溫妮",
+    "times": [
+      "五 / 6,7 / E 510"
     ]
   },
   {
@@ -30059,7 +30119,7 @@
     "cap": 80,
     "teacher": "黃翊之",
     "times": [
-      "一 / 10 /",
+      "一 / 10 / T 404",
       "四 / 7,8 / B 701"
     ]
   },
@@ -31163,7 +31223,7 @@
     "group": "",
     "title": "國際政治中的互賴武器化 ◇全英語授課",
     "cap": 12,
-    "teacher": "戰略所待聘",
+    "teacher": "夏憲斌",
     "times": [
       "二 / 8,9 / T 607"
     ]
@@ -32473,9 +32533,9 @@
     "group": "",
     "title": "英語華語教學 ◇雙語授課(中文/英文)",
     "cap": 90,
-    "teacher": "英文待聘",
+    "teacher": "顏瑊",
     "times": [
-      "/ /"
+      "五 / 8,9 / T 601"
     ]
   },
   {
@@ -34594,7 +34654,7 @@
     "cap": 40,
     "teacher": "張芸綺",
     "times": [
-      "一 / 6,7 / T 311"
+      "一 / 6,7 / B 115"
     ]
   },
   {
@@ -37764,7 +37824,7 @@
     "credits": 2,
     "group": "",
     "title": "莊子",
-    "cap": 175,
+    "cap": 85,
     "teacher": "殷善培",
     "times": [
       "四 / 1,2 / L 307"
@@ -37804,7 +37864,7 @@
     "credits": 2,
     "group": "",
     "title": "曲學通論",
-    "cap": 175,
+    "cap": 85,
     "teacher": "劉心慧",
     "times": [
       "二 / 8,9 / L 201"
@@ -37844,7 +37904,7 @@
     "credits": 2,
     "group": "",
     "title": "詩書畫與文創產業",
-    "cap": 175,
+    "cap": 85,
     "teacher": "絲凱郁",
     "times": [
       "五 / 3,4 / L 205"
@@ -37864,7 +37924,7 @@
     "credits": 2,
     "group": "",
     "title": "編輯與出版",
-    "cap": 175,
+    "cap": 60,
     "teacher": "陳進貴",
     "times": [
       "五 / 8,9 / L 507"
@@ -37884,7 +37944,7 @@
     "credits": 2,
     "group": "",
     "title": "文學療癒與敘事",
-    "cap": 175,
+    "cap": 85,
     "teacher": "林偉淑",
     "times": [
       "四 / 8,9 / L 201"
@@ -38167,7 +38227,7 @@
     "cap": "",
     "teacher": "李國印",
     "times": [
-      "二 / 3,4 / T 702"
+      "二 / 3,4 / T 505"
     ]
   },
   {
@@ -44332,7 +44392,7 @@
     "cap": 120,
     "teacher": "鍾博舜",
     "times": [
-      "四 / 3,4 / G 315"
+      "四 / 3,4 / B 712"
     ]
   },
   {
@@ -44352,7 +44412,7 @@
     "cap": 120,
     "teacher": "鍾博舜",
     "times": [
-      "四 / 3,4 / G 315"
+      "四 / 3,4 / B 712"
     ]
   },
   {
@@ -49974,7 +50034,7 @@
     "required": "必",
     "credits": 2,
     "group": "",
-    "title": "專題實驗（二） A1",
+    "title": "專題實驗（二）",
     "cap": "",
     "teacher": "",
     "times": [
@@ -49994,7 +50054,7 @@
     "required": "必",
     "credits": 2,
     "group": "",
-    "title": "專題實驗（二） A2",
+    "title": "專題實驗（二）",
     "cap": "",
     "teacher": "郭經華",
     "times": [
@@ -50014,7 +50074,7 @@
     "required": "必",
     "credits": 2,
     "group": "",
-    "title": "專題實驗（二） B1",
+    "title": "專題實驗（二）",
     "cap": "",
     "teacher": "謝正葦",
     "times": [
@@ -50034,7 +50094,7 @@
     "required": "必",
     "credits": 2,
     "group": "",
-    "title": "專題實驗（二） B2",
+    "title": "專題實驗（二）",
     "cap": "",
     "teacher": "黃國峰",
     "times": [
@@ -50054,7 +50114,7 @@
     "required": "必",
     "credits": 2,
     "group": "",
-    "title": "專題實驗（二） C1",
+    "title": "專題實驗（二）",
     "cap": "",
     "teacher": "楊志遠",
     "times": [
@@ -50074,7 +50134,7 @@
     "required": "必",
     "credits": 2,
     "group": "",
-    "title": "專題實驗（二） C2",
+    "title": "專題實驗（二）",
     "cap": "",
     "teacher": "顏淑惠",
     "times": [
@@ -51167,26 +51227,6 @@
     "teacher": "顏玉郁",
     "times": [
       "一 / 8,9,10 / E 805"
-    ]
-  },
-  {
-    "source": "TEIXM.htm",
-    "dept_block": "TEIXM.資工系碩士班 MASTER’S PROGRAM, DEPARTMENT OF COMPUTER SCIENCE AND INFORMATION ENGINEERING",
-    "grade": "1",
-    "seq": "8138",
-    "code": "E4594",
-    "major": null,
-    "term_order": "0",
-    "class": "A",
-    "group_div": null,
-    "required": "選",
-    "credits": 2,
-    "group": "",
-    "title": "智慧感知與電腦視覺",
-    "cap": "",
-    "teacher": "普溫妮",
-    "times": [
-      "五 / 6,7 / E 510"
     ]
   },
   {
@@ -67746,7 +67786,7 @@
     "teacher": "黃紹綱",
     "times": [
       "一 / 6 / E 304",
-      "四 / 3,4 / T 701"
+      "四 / 3,4 / G 315"
     ]
   },
   {
@@ -72353,7 +72393,7 @@
     "group": "",
     "title": "企業倫理",
     "cap": 100,
-    "teacher": "待聘",
+    "teacher": "黃振忠",
     "times": [
       "二 / 3,4 / B 117"
     ]
@@ -73564,7 +73604,7 @@
     "group": "",
     "title": "行銷管理研討",
     "cap": "",
-    "teacher": "待聘",
+    "teacher": "吳俊賢",
     "times": [
       "一 / 6,7,8 / L 206"
     ]
@@ -77651,7 +77691,7 @@
     "group": "",
     "title": "企業概論",
     "cap": 120,
-    "teacher": "待聘",
+    "teacher": "王建甫",
     "times": [
       "二 / 3,4 / B 428"
     ]
@@ -77671,7 +77711,7 @@
     "group": "",
     "title": "國際採購",
     "cap": 120,
-    "teacher": "待聘",
+    "teacher": "簡立",
     "times": [
       "三 / 6,7 / B 712"
     ]
@@ -85250,7 +85290,7 @@
     "group": "",
     "title": "行銷學",
     "cap": 80,
-    "teacher": "待聘",
+    "teacher": "吳建瑩",
     "times": [
       "四 / 9,10 / B 704"
     ]
@@ -85636,7 +85676,7 @@
     "group": "",
     "title": "勞動經濟學",
     "cap": 70,
-    "teacher": "待聘",
+    "teacher": "劉嘉瀅",
     "times": [
       "四 / 3,4 / B 602"
     ]
@@ -85816,7 +85856,7 @@
     "group": "",
     "title": "國際金融專題 原產經系",
     "cap": 60,
-    "teacher": "待聘",
+    "teacher": "陳玲瑜",
     "times": [
       "二 / 6,7 / B 309"
     ]
@@ -85979,7 +86019,7 @@
     "group": "",
     "title": "智慧應用經濟學 原產經系",
     "cap": 70,
-    "teacher": "待聘",
+    "teacher": "徐靖",
     "times": [
       "一 / 8,9 / B 425"
     ]
@@ -86019,7 +86059,7 @@
     "group": "",
     "title": "產業結構與賽局分析",
     "cap": 60,
-    "teacher": "待聘",
+    "teacher": "陳至吉",
     "times": [
       "一 / 7,8 / L 416"
     ]
@@ -86119,7 +86159,7 @@
     "group": "",
     "title": "能源經濟",
     "cap": 85,
-    "teacher": "待聘",
+    "teacher": "黃晏奇",
     "times": [
       "三 / 1,2 / B 602"
     ]
@@ -90887,26 +90927,6 @@
     "teacher": "羅瑭勻",
     "times": [
       "二 / 8,9 / CL 506"
-    ]
-  },
-  {
-    "source": "TZHAM.htm",
-    "dept_block": "TZHAM.健管所經營組 MASTER’S PROGRAM, DIVISION OF INTELLIGENT MANAGEMENT, GRADUATE INSTITUTE OF SENIOR HEALTHCARE MANAGEMENT",
-    "grade": "1",
-    "seq": "8462",
-    "code": "Z1074",
-    "major": null,
-    "term_order": "0",
-    "class": "A",
-    "group_div": null,
-    "required": "選",
-    "credits": 2,
-    "group": "",
-    "title": "運動、精準健康與社會：國際發展趨勢",
-    "cap": "",
-    "teacher": "黃乙純",
-    "times": [
-      "三 / 8,9 / CL 502"
     ]
   },
   {
