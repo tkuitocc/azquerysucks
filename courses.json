@@ -563,6 +563,26 @@
     "source": "A02.htm",
     "dept_block": "TNULB.核心課程Ｌ群－日 APPRECIATION OF CHINESE LITERATURE",
     "grade": "0",
+    "seq": "3172",
+    "code": "A2929",
+    "major": null,
+    "term_order": "0",
+    "class": "F",
+    "group_div": null,
+    "required": "必",
+    "credits": 2,
+    "group": "L",
+    "title": "文學名篇選讀：群己與生命",
+    "cap": 69,
+    "teacher": "周德良",
+    "times": [
+      "四 / 1,2 / L 302"
+    ]
+  },
+  {
+    "source": "A02.htm",
+    "dept_block": "TNULB.核心課程Ｌ群－日 APPRECIATION OF CHINESE LITERATURE",
+    "grade": "0",
     "seq": "2541",
     "code": "A2930",
     "major": null,
@@ -2096,7 +2116,7 @@
     "cap": 75,
     "teacher": "許維萍",
     "times": [
-      "三 / 1,2 / T 109"
+      "三 / 1,2 / Q 306"
     ]
   },
   {
@@ -5736,7 +5756,7 @@
     "cap": 72,
     "teacher": "陳韻如",
     "times": [
-      "五 / 1,2 / B 614"
+      "五 / 1,2 / Q 306"
     ]
   },
   {
@@ -10635,9 +10655,9 @@
     "group": "V",
     "title": "日本宗教文化 本科目為通識教育跨領域微學程課程，大學部學生均可選修",
     "cap": 69,
-    "teacher": "",
+    "teacher": "馬耀輝",
     "times": [
-      "/ /"
+      "二 / 9,10 / L 212"
     ]
   },
   {
@@ -10899,7 +10919,7 @@
     "cap": 69,
     "teacher": "胡延薇",
     "times": [
-      "二 / 7,8 / L 212"
+      "二 / 7,8 / B 501"
     ]
   },
   {
@@ -10919,7 +10939,7 @@
     "cap": 69,
     "teacher": "胡延薇",
     "times": [
-      "二 / 9,10 / L 212"
+      "二 / 9,10 / B 507"
     ]
   },
   {
@@ -10997,9 +11017,9 @@
     "group": "W",
     "title": "社會學導論 本科目為通識教育跨領域微學程課程，大學部學生均可選修",
     "cap": 69,
-    "teacher": "",
+    "teacher": "馬耀輝",
     "times": [
-      "/ /"
+      "三 / 9,10 / B 607"
     ]
   },
   {
@@ -12859,7 +12879,7 @@
     "cap": 70,
     "teacher": "黃文智",
     "times": [
-      "二 / 1,2 / SG 314"
+      "二 / 1,2 / SG 316"
     ]
   },
   {
@@ -12879,7 +12899,7 @@
     "cap": 70,
     "teacher": "黃文智",
     "times": [
-      "二 / 1,2 / SG 314"
+      "二 / 1,2 / SG 316"
     ]
   },
   {
@@ -16697,7 +16717,7 @@
     "group": "",
     "title": "男、女生體育－籃球興趣班 五虎崗籃球場(B3+B4),雨備游泳館N202",
     "cap": 60,
-    "teacher": "",
+    "teacher": "新／待聘",
     "times": [
       "一 / 7,8 /"
     ]
@@ -16737,7 +16757,7 @@
     "group": "",
     "title": "男、女生體育－籃球興趣班 田徑場旁籃球場(B2),雨備游泳館N201 ◇全英語授課",
     "cap": 65,
-    "teacher": "",
+    "teacher": "新／待聘",
     "times": [
       "二 / 9,10 /"
     ]
@@ -20668,7 +20688,7 @@
     "cap": "",
     "teacher": "趙慕芬,游佳萍",
     "times": [
-      "二 / 7 / L 204",
+      "二 / 7 / B 605",
       "二 / 8,9 / B 605"
     ]
   },
@@ -22050,6 +22070,26 @@
     "teacher": "楊鎮源",
     "times": [
       "二 / 9,10 / E 238"
+    ]
+  },
+  {
+    "source": "D02.htm",
+    "dept_block": "TDQBB.中學教育學程 SECONDARY TEACHER EDUCATION PROGRAM",
+    "grade": "3",
+    "seq": "3171",
+    "code": "D0146",
+    "major": null,
+    "term_order": "0",
+    "class": "A",
+    "group_div": null,
+    "required": "必",
+    "credits": 2,
+    "group": "",
+    "title": "中等學校教育實習",
+    "cap": "",
+    "teacher": "林怡君",
+    "times": [
+      "/ /"
     ]
   },
   {
@@ -26016,7 +26056,7 @@
     "cap": 80,
     "teacher": "吳怡芬",
     "times": [
-      "三 / 3,4 / T 701"
+      "三 / 3,4 / T 601"
     ]
   },
   {
@@ -29728,8 +29768,8 @@
     "cap": 70,
     "teacher": "艾之涵",
     "times": [
-      "三 / 3,4 / T 601",
-      "三 / 6 / T 601"
+      "三 / 3,4 / T 701",
+      "三 / 6 / T 701"
     ]
   },
   {
@@ -36212,7 +36252,7 @@
     "source": "TABAJ.htm",
     "dept_block": "TABAJ.資圖系數位碩專班 E-LEARNING EXECUTIVE MASTER’S PROGRAM IN DIGITAL PUBLISHING AND ARCHIVING",
     "grade": "2",
-    "seq": "8537",
+    "seq": "8514",
     "code": "T8000",
     "major": null,
     "term_order": "0",
@@ -36232,7 +36272,7 @@
     "source": "TABBJ.htm",
     "dept_block": "TABBJ.資圖系數位碩專班 E-LEARNING EXECUTIVE MASTER’S PROGRAM, DEPARTMENT OF INFORMATION AND LIBRARY SCIENCE",
     "grade": "2",
-    "seq": "8538",
+    "seq": "8515",
     "code": "T8000",
     "major": null,
     "term_order": "0",
@@ -38327,7 +38367,7 @@
     "cap": "",
     "teacher": "周德良",
     "times": [
-      "/ /"
+      "四 / 3,4 / L 303"
     ]
   },
   {
@@ -41020,7 +41060,7 @@
     "source": "TDJBJ.htm",
     "dept_block": "TDJBJ.教設系課程碩專班 EXECUTIVE MASTER’S PROGRAM IN CURRICULUM AND INSTRUCTION, DEPARTMENT OF EDUCATION AND FUTURES DESIGN",
     "grade": "2",
-    "seq": "8540",
+    "seq": "8516",
     "code": "T8000",
     "major": null,
     "term_order": "0",
@@ -42425,7 +42465,7 @@
     "source": "TDXXD.htm",
     "dept_block": "TDXXD.教管博士班 DOCTORAL PROGRAM OF EDUCATIONAL LEADERSHIP AND TECHNOLOGY MANAGEMENT",
     "grade": "2",
-    "seq": "9101",
+    "seq": "9096",
     "code": "T8000",
     "major": null,
     "term_order": "0",
@@ -49165,7 +49205,7 @@
     "group": "",
     "title": "邏輯設計實驗 B2",
     "cap": 30,
-    "teacher": "待聘",
+    "teacher": "邱建勝",
     "times": [
       "三 / 6,7,8 / E 201"
     ]
@@ -49693,7 +49733,7 @@
     "group": "",
     "title": "資訊系統實驗(二) A2",
     "cap": 30,
-    "teacher": "待聘",
+    "teacher": "邱建勝",
     "times": [
       "四 / 2,3,4 / E 213"
     ]
@@ -50036,7 +50076,7 @@
     "group": "",
     "title": "專題實驗（二）",
     "cap": "",
-    "teacher": "",
+    "teacher": "林俐德",
     "times": [
       "/ /"
     ]
@@ -52911,7 +52951,7 @@
     "source": "TENXJ.htm",
     "dept_block": "TENXJ.航太系碩專班 EXECUTIVE MASTER’S PROGRAM, DEPARTMENT OF AEROSPACE ENGINEERING",
     "grade": "2",
-    "seq": "8542",
+    "seq": "8517",
     "code": "T8000",
     "major": null,
     "term_order": "0",
@@ -52924,7 +52964,7 @@
     "cap": "",
     "teacher": "洪健君",
     "times": [
-      "六 / 3 /"
+      "日 / 2 /"
     ]
   },
   {
@@ -58905,26 +58945,6 @@
     ]
   },
   {
-    "source": "TEXAD.htm",
-    "dept_block": "TEXAD.機器人博士學程 DOCTORAL PROGRAM IN ROBOTICS, COLLEGE OF ENGINEERING",
-    "grade": "2",
-    "seq": "9096",
-    "code": "T8000",
-    "major": null,
-    "term_order": "0",
-    "class": "A",
-    "group_div": null,
-    "required": "必",
-    "credits": 0,
-    "group": "",
-    "title": "論文",
-    "cap": "",
-    "teacher": "劉寅春",
-    "times": [
-      "日 / 8 /"
-    ]
-  },
-  {
     "source": "TFFXB.htm",
     "dept_block": "TFFXB.法文系（日） DEPARTMENT OF FRENCH",
     "grade": "4",
@@ -63023,7 +63043,7 @@
     "source": "TFJXJ.htm",
     "dept_block": "TFJXJ.日文系碩專班 EXECUTIVE MASTER’S PROGRAM, DEPARTMENT OF JAPANESE",
     "grade": "2",
-    "seq": "8544",
+    "seq": "8518",
     "code": "T8000",
     "major": null,
     "term_order": "0",
@@ -66231,7 +66251,7 @@
     "source": "TFOXM.htm",
     "dept_block": "TFOXM.歐語系碩士班 MASTER’S PROGRAM, DEPARTMENT OF EUROPEAN LANGUAGES AND CULTURES",
     "grade": "2",
-    "seq": "8545",
+    "seq": "8519",
     "code": "T8000",
     "major": null,
     "term_order": "0",
@@ -69017,7 +69037,7 @@
     "cap": 80,
     "teacher": "助教",
     "times": [
-      "三 / 10 / B 607"
+      "三 / 10 / B 701"
     ]
   },
   {
@@ -69779,7 +69799,7 @@
     "cap": 100,
     "teacher": "助教",
     "times": [
-      "二 / 8 / L 401"
+      "二 / 8 / B 613"
     ]
   },
   {
@@ -69919,7 +69939,7 @@
     "cap": 100,
     "teacher": "新／待聘",
     "times": [
-      "二 / 9 / L 401"
+      "二 / 9 / B 613"
     ]
   },
   {
@@ -74108,7 +74128,7 @@
     "cap": 110,
     "teacher": "助教",
     "times": [
-      "二 / 1 / SG 316"
+      "二 / 1 / SG 321"
     ]
   },
   {
@@ -74208,7 +74228,7 @@
     "cap": 160,
     "teacher": "助教",
     "times": [
-      "二 / 2 / SG 316"
+      "二 / 2 / SG 321"
     ]
   },
   {
@@ -74368,7 +74388,7 @@
     "cap": 180,
     "teacher": "蔡志遠",
     "times": [
-      "一 / 8,9 / B 515"
+      "一 / 8,9 / B 712"
     ]
   },
   {
@@ -74388,7 +74408,7 @@
     "cap": 180,
     "teacher": "蔡志遠",
     "times": [
-      "一 / 8,9 / B 515"
+      "一 / 8,9 / B 712"
     ]
   },
   {
@@ -74408,7 +74428,7 @@
     "cap": 180,
     "teacher": "蔡志遠",
     "times": [
-      "一 / 8,9 / B 515"
+      "一 / 8,9 / B 712"
     ]
   },
   {
@@ -75757,7 +75777,7 @@
     "cap": "",
     "teacher": "吳坤山",
     "times": [
-      "二 / 6,7 / B 605"
+      "二 / 6,7 / L 204"
     ]
   },
   {
@@ -77410,7 +77430,7 @@
     "cap": 175,
     "teacher": "陳姵君",
     "times": [
-      "一 / 9,10 / B 712"
+      "一 / 9,10 / B 119"
     ]
   },
   {
@@ -80847,7 +80867,7 @@
     "cap": 90,
     "teacher": "助教",
     "times": [
-      "二 / 7 / B 501"
+      "二 / 7 / B 120"
     ]
   },
   {
@@ -81248,7 +81268,7 @@
     "cap": 120,
     "teacher": "陳玉瓏",
     "times": [
-      "一 / 7,8 / B 712",
+      "一 / 7,8 / L 301",
       "三 / 6 / B 704"
     ]
   },
@@ -89129,7 +89149,7 @@
     "source": "TSNXD.htm",
     "dept_block": "TSNXD.數學系博士班 DOCTORAL PROGRAM, DEPARTMENT OF APPLIED MATHEMATICS AND DATA SCIENCE",
     "grade": "2",
-    "seq": "9102",
+    "seq": "9097",
     "code": "T8000",
     "major": null,
     "term_order": "0",
@@ -92132,7 +92152,7 @@
     "cap": 80,
     "teacher": "政法待聘",
     "times": [
-      "一 / 7,8 / L 301"
+      "一 / 3,4 / L 212"
     ]
   },
   {
@@ -92602,7 +92622,7 @@
     "source": "ULPXJ.htm",
     "dept_block": "ULPXJ.政法系碩專班 EXECUTIVE MASTER’S PROGRAM OF PUBLIC POLICY (EMPP) IN PUBLIC ADMINISTRATION AND LAW",
     "grade": "2",
-    "seq": "8549",
+    "seq": "8520",
     "code": "T8000",
     "major": null,
     "term_order": "0",
@@ -92622,7 +92642,7 @@
     "source": "ULPXM.htm",
     "dept_block": "ULPXM.政法系碩士班 MASTER’S PROGRAM OF PUBLIC POLICY IN PUBLIC ADMINISTRATION AND LAW",
     "grade": "2",
-    "seq": "8550",
+    "seq": "8521",
     "code": "T8000",
     "major": null,
     "term_order": "0",
@@ -93600,7 +93620,7 @@
     "cap": 80,
     "teacher": "助教",
     "times": [
-      "三 / 9 / B 607"
+      "三 / 9 / B 701"
     ]
   },
   {
