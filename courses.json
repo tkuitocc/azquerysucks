@@ -16410,7 +16410,7 @@
     "code": "T9873",
     "major": null,
     "term_order": "0",
-    "class": "A",
+    "class": "AA",
     "group_div": null,
     "required": "必",
     "credits": 1,
@@ -16430,7 +16430,7 @@
     "code": "T9873",
     "major": null,
     "term_order": "0",
-    "class": "B",
+    "class": "AB",
     "group_div": null,
     "required": "必",
     "credits": 1,
@@ -16450,7 +16450,7 @@
     "code": "T9873",
     "major": null,
     "term_order": "0",
-    "class": "C",
+    "class": "AC",
     "group_div": null,
     "required": "必",
     "credits": 1,
@@ -16470,7 +16470,7 @@
     "code": "T9873",
     "major": null,
     "term_order": "0",
-    "class": "D",
+    "class": "AD",
     "group_div": null,
     "required": "必",
     "credits": 1,
@@ -16490,7 +16490,7 @@
     "code": "T9873",
     "major": null,
     "term_order": "0",
-    "class": "E",
+    "class": "AE",
     "group_div": null,
     "required": "必",
     "credits": 1,
@@ -16510,7 +16510,7 @@
     "code": "T9873",
     "major": null,
     "term_order": "0",
-    "class": "F",
+    "class": "AF",
     "group_div": null,
     "required": "必",
     "credits": 1,
@@ -16530,7 +16530,7 @@
     "code": "T9873",
     "major": null,
     "term_order": "0",
-    "class": "G",
+    "class": "AG",
     "group_div": null,
     "required": "必",
     "credits": 1,
@@ -16550,7 +16550,7 @@
     "code": "T9873",
     "major": null,
     "term_order": "0",
-    "class": "H",
+    "class": "AH",
     "group_div": null,
     "required": "必",
     "credits": 1,
@@ -16570,7 +16570,7 @@
     "code": "T9873",
     "major": null,
     "term_order": "0",
-    "class": "I",
+    "class": "AI",
     "group_div": null,
     "required": "必",
     "credits": 1,
@@ -16590,7 +16590,7 @@
     "code": "T9873",
     "major": null,
     "term_order": "0",
-    "class": "J",
+    "class": "AJ",
     "group_div": null,
     "required": "必",
     "credits": 1,
@@ -16610,7 +16610,7 @@
     "code": "T9873",
     "major": null,
     "term_order": "0",
-    "class": "K",
+    "class": "AK",
     "group_div": null,
     "required": "必",
     "credits": 1,
@@ -16630,7 +16630,7 @@
     "code": "T9873",
     "major": null,
     "term_order": "0",
-    "class": "L",
+    "class": "AL",
     "group_div": null,
     "required": "必",
     "credits": 1,
@@ -16650,7 +16650,7 @@
     "code": "T9873",
     "major": null,
     "term_order": "0",
-    "class": "M",
+    "class": "AM",
     "group_div": null,
     "required": "必",
     "credits": 1,
@@ -16670,7 +16670,7 @@
     "code": "T9873",
     "major": null,
     "term_order": "0",
-    "class": "N",
+    "class": "AN",
     "group_div": null,
     "required": "必",
     "credits": 1,
@@ -16690,7 +16690,7 @@
     "code": "T9873",
     "major": null,
     "term_order": "0",
-    "class": "O",
+    "class": "AO",
     "group_div": null,
     "required": "必",
     "credits": 1,
@@ -16710,14 +16710,14 @@
     "code": "T9873",
     "major": null,
     "term_order": "0",
-    "class": "P",
+    "class": "AP",
     "group_div": null,
     "required": "必",
     "credits": 1,
     "group": "",
     "title": "男、女生體育－籃球興趣班 五虎崗籃球場(B3+B4),雨備游泳館N202",
     "cap": 60,
-    "teacher": "新／待聘",
+    "teacher": "陳緯哲",
     "times": [
       "一 / 7,8 /"
     ]
@@ -16730,7 +16730,7 @@
     "code": "T9873",
     "major": null,
     "term_order": "0",
-    "class": "Q",
+    "class": "AQ",
     "group_div": null,
     "required": "必",
     "credits": 1,
@@ -16750,7 +16750,7 @@
     "code": "T9873",
     "major": null,
     "term_order": "0",
-    "class": "R",
+    "class": "AR",
     "group_div": null,
     "required": "必",
     "credits": 1,
@@ -17377,7 +17377,7 @@
     "group": "",
     "title": "男、女生體育-重量訓練 體育館SG323重訓室",
     "cap": 55,
-    "teacher": "",
+    "teacher": "黃呈達",
     "times": [
       "四 / 1,2 / SG 323"
     ]
@@ -18299,7 +18299,6 @@
     "cap": 100,
     "teacher": "林嘉琪,甘偵蓉",
     "times": [
-      "/ /",
       "三 / 7,8,9 /"
     ]
   },
@@ -19384,7 +19383,6 @@
     "cap": 100,
     "teacher": "何政昌,胡敏君",
     "times": [
-      "/ /",
       "一 / 11,12,13 /"
     ]
   },
@@ -20606,7 +20604,7 @@
     "group": "",
     "title": "研究方法",
     "cap": 50,
-    "teacher": "李命志",
+    "teacher": "張鼎煥",
     "times": [
       "三 / 12,13,14 / D 404"
     ]
@@ -20989,7 +20987,7 @@
     "cap": 160,
     "teacher": "王潔",
     "times": [
-      "四 / 3,4 / L 407"
+      "二 / 3,4 / B 115"
     ]
   },
   {
@@ -23773,7 +23771,7 @@
     "credits": 2,
     "group": "",
     "title": "在地文化敘事 1.初選依系送名單選課。 ◇全英語授課",
-    "cap": "",
+    "cap": 70,
     "teacher": "楊智明",
     "times": [
       "二 / 8,9 / Q 202"
@@ -26733,7 +26731,7 @@
     "credits": 2,
     "group": "",
     "title": "商用英文 ◇全英語授課",
-    "cap": 90,
+    "cap": 120,
     "teacher": "張介英",
     "times": [
       "三 / 1,2 / T 110"
@@ -26773,7 +26771,7 @@
     "credits": 2,
     "group": "",
     "title": "ＡＩ輔助口譯入門 ◇全英語授課",
-    "cap": 50,
+    "cap": 90,
     "teacher": "張介英",
     "times": [
       "一 / 3,4 / T 212"
@@ -31647,7 +31645,7 @@
     "cap": "",
     "teacher": "吳宇凡",
     "times": [
-      "/ /"
+      "三 / 3,4 / L 526"
     ]
   },
   {
@@ -31687,7 +31685,7 @@
     "cap": "",
     "teacher": "資圖系待聘１",
     "times": [
-      "三 / 3,4 / L 526"
+      "三 / 6,7 / B 206"
     ]
   },
   {
@@ -31707,7 +31705,7 @@
     "cap": "",
     "teacher": "資圖系待聘2",
     "times": [
-      "五 / 3,4 / L 526"
+      "四 / 3,4 / L 526"
     ]
   },
   {
@@ -31784,7 +31782,7 @@
     "credits": 3,
     "group": "",
     "title": "訊息設計 1.初選依系送名單選課。 2.請參考教學計畫表說明再行加選。 文化創意產業學程課程 ◇雙語授課(中文/英文)",
-    "cap": "",
+    "cap": 60,
     "teacher": "詹鎮邦",
     "times": [
       "二 / 8,9,10 / O 205"
@@ -31804,7 +31802,7 @@
     "credits": 3,
     "group": "",
     "title": "人工智慧倫理 1.初選依系送名單選課。2.請參考教學計畫表說明再行加選。3.小班制教學，限40人。 ◇雙語授課(中文/英文)",
-    "cap": "",
+    "cap": 40,
     "teacher": "張惠嵐",
     "times": [
       "一 / 7,8,9 / O 504"
@@ -35091,7 +35089,7 @@
     "credits": 2,
     "group": "",
     "title": "資訊傳播專題講座 初選依系送名單選課。 ◇講座課程",
-    "cap": "",
+    "cap": 200,
     "teacher": "卓美玲",
     "times": [
       "三 / 6,7 / Q 409"
@@ -36707,7 +36705,7 @@
     "cap": 175,
     "teacher": "資圖系待聘１",
     "times": [
-      "一 / 6,7 /"
+      "一 / 6,7 / L 412"
     ]
   },
   {
@@ -36967,7 +36965,7 @@
     "cap": 175,
     "teacher": "資圖系待聘１",
     "times": [
-      "/ /"
+      "四 / 3,4 / L 302"
     ]
   },
   {
@@ -37063,7 +37061,7 @@
     "required": "選",
     "credits": 2,
     "group": "",
-    "title": "大數據概論與應用 淡江大學智慧人文實務創新學分學程",
+    "title": "大數據概論與應用",
     "cap": 50,
     "teacher": "資圖系待聘2",
     "times": [
@@ -37287,7 +37285,7 @@
     "cap": 175,
     "teacher": "資圖系待聘１",
     "times": [
-      "/ /"
+      "一 / 3,4 / L 401"
     ]
   },
   {
@@ -37661,7 +37659,7 @@
     "class": "A",
     "group_div": null,
     "required": "選",
-    "credits": 4,
+    "credits": 2,
     "group": "",
     "title": "文法與修辭學",
     "cap": 85,
@@ -38245,9 +38243,10 @@
     "group": "",
     "title": "ＡＩ融入華語教學實踐專題",
     "cap": "",
-    "teacher": "李國印",
+    "teacher": "李國印,湯謦華",
     "times": [
-      "二 / 3,4 / T 505"
+      "二 / 3 / T 505",
+      "二 / 4 / T 505"
     ]
   },
   {
@@ -39085,7 +39084,7 @@
     "credits": 3,
     "group": "",
     "title": "數位影片創意製作 1.初選由註課中心代選。 2.請參考教學計畫表說明再行加選。不提供交換生選修",
-    "cap": "",
+    "cap": 63,
     "teacher": "詹鎮邦",
     "times": [
       "四 / 7,8,9 / O 205"
@@ -39125,7 +39124,7 @@
     "credits": 3,
     "group": "",
     "title": "色彩應用 1.初選依系送名單選課。 2.請參考教學計畫表說明再行加選。不提供交換生選修",
-    "cap": "",
+    "cap": 63,
     "teacher": "孫蒨鈺",
     "times": [
       "四 / 2,3,4 / O 205"
@@ -39145,7 +39144,7 @@
     "credits": 3,
     "group": "",
     "title": "程式設計 1.初選依系送名單選課。 2.請參考教學計畫表說明再行加選。不提供交換生選修",
-    "cap": "",
+    "cap": 63,
     "teacher": "施建州",
     "times": [
       "一 / 8,9,10 / O 205"
@@ -39165,7 +39164,7 @@
     "credits": 3,
     "group": "",
     "title": "人機互動設計 1.初選依系送名單選課。",
-    "cap": "",
+    "cap": 60,
     "teacher": "江舜智",
     "times": [
       "一 / 5,6,7 / O 205"
@@ -39225,7 +39224,7 @@
     "credits": 3,
     "group": "",
     "title": "平面設計 1.初選依系送名單選課。",
-    "cap": "",
+    "cap": 63,
     "teacher": "林亭羽",
     "times": [
       "五 / 6,7,8 / O 205"
@@ -39265,7 +39264,7 @@
     "credits": 3,
     "group": "",
     "title": "互動體驗行銷 1.初選依系送名單選課。2.請參考教學計畫表說明再行加選。淡江大學智慧人文實務創新學分學程",
-    "cap": "",
+    "cap": 70,
     "teacher": "田詩薇",
     "times": [
       "四 / 2,3,4 / Q 202"
@@ -39285,7 +39284,7 @@
     "credits": 3,
     "group": "",
     "title": "網路服務設計實務 1.初選依系送名單選課。 2.請參考教學計畫表說明再行加選。不提供交換生選修",
-    "cap": "",
+    "cap": 63,
     "teacher": "施建州",
     "times": [
       "五 / 2,3,4 / O 205"
@@ -39305,7 +39304,7 @@
     "credits": 2,
     "group": "",
     "title": "互動裝置設計 1.初選依系送名單選課。 2.請參考教學計畫表說明再行加選。不提供交換生選修",
-    "cap": "",
+    "cap": 63,
     "teacher": "林俊賢",
     "times": [
       "三 / 2,3 / O 205"
@@ -39325,7 +39324,7 @@
     "credits": 3,
     "group": "",
     "title": "物質文化分析 初選依系送名單選課。",
-    "cap": "",
+    "cap": 50,
     "teacher": "楊智明",
     "times": [
       "一 / 3,4,5 / Q 202"
@@ -39345,7 +39344,7 @@
     "credits": 3,
     "group": "",
     "title": "美學策略與設計 1.初選依系送名單選課。 2.請參考教學計畫表說明再行加選。 3.限70人。",
-    "cap": "",
+    "cap": 70,
     "teacher": "葛昌惠",
     "times": [
       "二 / 2,3,4 / L 306"
@@ -39425,7 +39424,7 @@
     "credits": 3,
     "group": "",
     "title": "創意事業企劃 1.初選依系送名單選課。 2.請參考教學計畫表說明再行加選。",
-    "cap": "",
+    "cap": 110,
     "teacher": "張惠嵐",
     "times": [
       "二 / 7,8,9 / L 304"
@@ -39445,7 +39444,7 @@
     "credits": 3,
     "group": "",
     "title": "互動介面設計 1.初選依系送名單選課。 2.請參考教學計畫表說明再行加選。 3.不提供交換生選修。",
-    "cap": "",
+    "cap": 63,
     "teacher": "施建州",
     "times": [
       "三 / 8,9,10 / O 205"
@@ -39485,7 +39484,7 @@
     "credits": 3,
     "group": "",
     "title": "大數據分析概論 初選依系送名單選課。淡江大學智慧人文實務創新學分學程。",
-    "cap": "",
+    "cap": 60,
     "teacher": "卓美玲",
     "times": [
       "二 / 3,4,5 / O 205"
@@ -39566,7 +39565,7 @@
     "credits": 2,
     "group": "",
     "title": "創意未來設計專題 1.初選依系送名單選課。 2.請參考教學計畫表說明再行加選。 3.限30人。",
-    "cap": "",
+    "cap": 30,
     "teacher": "任偉強",
     "times": [
       "一 / 3,4 / O 205"
@@ -41834,7 +41833,7 @@
     "group": "",
     "title": "數位影像處理與實習 限本系生",
     "cap": 62,
-    "teacher": "彭啓東",
+    "teacher": "彭啟東",
     "times": [
       "五 / 3,4 / L 102"
     ]
@@ -57104,7 +57103,7 @@
     "cap": 75,
     "teacher": "助教",
     "times": [
-      "三 / 8 / E 236"
+      "二 / 2 / B 204"
     ]
   },
   {
@@ -57124,7 +57123,7 @@
     "cap": 75,
     "teacher": "助教",
     "times": [
-      "二 / 2 / B 204"
+      "三 / 8 / E 236"
     ]
   },
   {
@@ -58026,7 +58025,7 @@
     "cap": 175,
     "teacher": "吳榮厚",
     "times": [
-      "五 / 13,14 / E 404"
+      "五 / 11,12 / E 404"
     ]
   },
   {
@@ -62321,106 +62320,6 @@
     "source": "TFJXB.htm",
     "dept_block": "TFJXB.日文系（日） DEPARTMENT OF JAPANESE",
     "grade": "4",
-    "seq": "1024",
-    "code": "F1161",
-    "major": null,
-    "term_order": "2",
-    "class": "P",
-    "group_div": null,
-    "required": "選",
-    "credits": 4,
-    "group": "",
-    "title": "日本多元文化實習 限本系生 依系送名單選課 ◇全時全職校外實習課程",
-    "cap": "",
-    "teacher": "蔡欣吟",
-    "times": [
-      "/ /"
-    ]
-  },
-  {
-    "source": "TFJXB.htm",
-    "dept_block": "TFJXB.日文系（日） DEPARTMENT OF JAPANESE",
-    "grade": "4",
-    "seq": "1025",
-    "code": "F1162",
-    "major": null,
-    "term_order": "2",
-    "class": "P",
-    "group_div": null,
-    "required": "選",
-    "credits": 4,
-    "group": "",
-    "title": "日本產業實習 限本系生 依系送名單選課 ◇全時全職校外實習課程",
-    "cap": "",
-    "teacher": "蔡欣吟",
-    "times": [
-      "/ /"
-    ]
-  },
-  {
-    "source": "TFJXB.htm",
-    "dept_block": "TFJXB.日文系（日） DEPARTMENT OF JAPANESE",
-    "grade": "4",
-    "seq": "1026",
-    "code": "F1353",
-    "major": null,
-    "term_order": "2",
-    "class": "A",
-    "group_div": null,
-    "required": "必",
-    "credits": 2,
-    "group": "A",
-    "title": "日語會話（四）實務 限本系生 依系送名單選課 ◇全時全職校外實習課程",
-    "cap": "",
-    "teacher": "蔡欣吟",
-    "times": [
-      "/ /"
-    ]
-  },
-  {
-    "source": "TFJXB.htm",
-    "dept_block": "TFJXB.日文系（日） DEPARTMENT OF JAPANESE",
-    "grade": "4",
-    "seq": "1027",
-    "code": "F1355",
-    "major": null,
-    "term_order": "2",
-    "class": "A",
-    "group_div": null,
-    "required": "必",
-    "credits": 1,
-    "group": "C",
-    "title": "畢業專題寫作與指導實務 限本系生 依系送名單選課 ◇全時全職校外實習課程",
-    "cap": "",
-    "teacher": "蔡欣吟",
-    "times": [
-      "/ /"
-    ]
-  },
-  {
-    "source": "TFJXB.htm",
-    "dept_block": "TFJXB.日文系（日） DEPARTMENT OF JAPANESE",
-    "grade": "4",
-    "seq": "1028",
-    "code": "F1356",
-    "major": null,
-    "term_order": "0",
-    "class": "A",
-    "group_div": null,
-    "required": "必",
-    "credits": 2,
-    "group": "D",
-    "title": "商用日文習作實務 ◇全時全職校外實習課程",
-    "cap": "",
-    "teacher": "蔡欣吟",
-    "times": [
-      "/ /"
-    ]
-  },
-  {
-    "source": "TFJXB.htm",
-    "dept_block": "TFJXB.日文系（日） DEPARTMENT OF JAPANESE",
-    "grade": "4",
     "seq": "1029",
     "code": "F1871",
     "major": null,
@@ -62957,66 +62856,6 @@
     "teacher": "黃琬茜",
     "times": [
       "一 / 11,12 / B 512"
-    ]
-  },
-  {
-    "source": "TFJXE.htm",
-    "dept_block": "TFJXE.日文系（進學） DEPARTMENT OF JAPANESE",
-    "grade": "4",
-    "seq": "6052",
-    "code": "F1353",
-    "major": null,
-    "term_order": "2",
-    "class": "A",
-    "group_div": null,
-    "required": "必",
-    "credits": 2,
-    "group": "A",
-    "title": "日語會話（四）實務 ◇全時全職校外實習課程",
-    "cap": "",
-    "teacher": "樋口達郎",
-    "times": [
-      "/ /"
-    ]
-  },
-  {
-    "source": "TFJXE.htm",
-    "dept_block": "TFJXE.日文系（進學） DEPARTMENT OF JAPANESE",
-    "grade": "4",
-    "seq": "6053",
-    "code": "F1355",
-    "major": null,
-    "term_order": "2",
-    "class": "A",
-    "group_div": null,
-    "required": "必",
-    "credits": 1,
-    "group": "C",
-    "title": "畢業專題寫作與指導實務 ◇全時全職校外實習課程",
-    "cap": "",
-    "teacher": "蔡欣吟",
-    "times": [
-      "/ /"
-    ]
-  },
-  {
-    "source": "TFJXE.htm",
-    "dept_block": "TFJXE.日文系（進學） DEPARTMENT OF JAPANESE",
-    "grade": "4",
-    "seq": "6054",
-    "code": "F1356",
-    "major": null,
-    "term_order": "0",
-    "class": "A",
-    "group_div": null,
-    "required": "必",
-    "credits": 2,
-    "group": "D",
-    "title": "商用日文習作實務 ◇全時全職校外實習課程",
-    "cap": "",
-    "teacher": "蔡欣吟",
-    "times": [
-      "/ /"
     ]
   },
   {
@@ -68372,7 +68211,7 @@
     "group": "",
     "title": "商事法",
     "cap": 100,
-    "teacher": "新／待聘",
+    "teacher": "鄭嘉欣",
     "times": [
       "五 / 7,8 / B 708"
     ]
@@ -80562,11 +80401,11 @@
     "required": "選",
     "credits": 3,
     "group": "",
-    "title": "資訊安全管理系統實務",
+    "title": "AI Agent與智慧商業分析",
     "cap": 30,
-    "teacher": "張簡雅文",
+    "teacher": "陳智揚",
     "times": [
-      "三 / 12,13,14 / D 403"
+      "四 / 12,13,14 / D 313"
     ]
   },
   {
