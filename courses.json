@@ -14097,7 +14097,7 @@
     "group": "",
     "title": "男、女生體育－籃球興趣班 田徑場旁籃球場(B2),雨備游泳館N204 ◇全英語授課",
     "cap": 60,
-    "teacher": "葉錦樹",
+    "teacher": "新／待聘",
     "times": [
       "二 / 7,8 /"
     ]
@@ -14915,7 +14915,7 @@
     "required": "必",
     "credits": 1,
     "group": "",
-    "title": "男、女生體育－網球興趣班 網球場,雨備第1周體育館地下1樓武術室,其他周次SG245",
+    "title": "男、女生體育－網球興趣班 網球場，雨備第一周游泳館N201，其他周次SG245",
     "cap": 45,
     "teacher": "范姜逸敏",
     "times": [
@@ -14975,7 +14975,7 @@
     "required": "必",
     "credits": 1,
     "group": "",
-    "title": "男、女生體育－網球興趣班 網球場,雨備SG245",
+    "title": "男、女生體育－網球興趣班 網球場,雨備第1周體育館地下1樓武術室，其他周次SG245",
     "cap": 45,
     "teacher": "張嘉雄",
     "times": [
@@ -16015,7 +16015,7 @@
     "required": "必",
     "credits": 1,
     "group": "",
-    "title": "男、女生體育－籃球裁判興趣班 體育館7樓籃球場",
+    "title": "男、女生體育－籃球裁判興趣班 體育館7樓籃球場（A）",
     "cap": 50,
     "teacher": "張弓弘",
     "times": [
@@ -20783,7 +20783,7 @@
     "required": "選",
     "credits": 3,
     "group": "",
-    "title": "大型語言模型與資訊安全系統 TAICA課程，請至https://taicatw.net/115學年度下學期開設課程清單/查詢。收校級mail修課訊息。 ◇遠距收播外校課程◇全英語授課",
+    "title": "大型語言模型與資訊安全系統 TAICA課程，請至https://taicatw.net/115學年度下學期開設課程清單/查詢特殊要求。收校級mail修課訊息。 ◇遠距收播外校課程◇全英語授課",
     "cap": 100,
     "teacher": "林俊叡",
     "times": [
@@ -64402,6 +64402,46 @@
     "source": "TFOAB.htm",
     "dept_block": "TFOAB.歐語系法文組 DIVISION OF FRENCH, DEPARTMENT OF EUROPEAN LANGUAGES AND CULTURES",
     "grade": "2",
+    "seq": "3175",
+    "code": "F1186",
+    "major": null,
+    "term_order": "0",
+    "class": "A",
+    "group_div": null,
+    "required": "選",
+    "credits": 2,
+    "group": "",
+    "title": "職場實務及產學合作",
+    "cap": 175,
+    "teacher": "楊淑娟",
+    "times": [
+      "二 / 8,9 / B 706"
+    ]
+  },
+  {
+    "source": "TFOAB.htm",
+    "dept_block": "TFOAB.歐語系法文組 DIVISION OF FRENCH, DEPARTMENT OF EUROPEAN LANGUAGES AND CULTURES",
+    "grade": "2",
+    "seq": "3178",
+    "code": "F1545",
+    "major": null,
+    "term_order": "0",
+    "class": "A",
+    "group_div": null,
+    "required": "選",
+    "credits": 2,
+    "group": "",
+    "title": "法國文藝思潮流變：從文藝復興到當代",
+    "cap": 30,
+    "teacher": "鄭安群",
+    "times": [
+      "四 / 6,7 / L 407"
+    ]
+  },
+  {
+    "source": "TFOAB.htm",
+    "dept_block": "TFOAB.歐語系法文組 DIVISION OF FRENCH, DEPARTMENT OF EUROPEAN LANGUAGES AND CULTURES",
+    "grade": "2",
     "seq": "1168",
     "code": "F1663",
     "major": null,
@@ -64661,6 +64701,26 @@
   {
     "source": "TFOAB.htm",
     "dept_block": "TFOAB.歐語系法文組 DIVISION OF FRENCH, DEPARTMENT OF EUROPEAN LANGUAGES AND CULTURES",
+    "grade": "3",
+    "seq": "3179",
+    "code": "F1768",
+    "major": null,
+    "term_order": "0",
+    "class": "A",
+    "group_div": null,
+    "required": "選",
+    "credits": 2,
+    "group": "",
+    "title": "法國短篇文學選讀",
+    "cap": 60,
+    "teacher": "鄭安群",
+    "times": [
+      "三 / 8,9 / L 306"
+    ]
+  },
+  {
+    "source": "TFOAB.htm",
+    "dept_block": "TFOAB.歐語系法文組 DIVISION OF FRENCH, DEPARTMENT OF EUROPEAN LANGUAGES AND CULTURES",
     "grade": "4",
     "seq": "1181",
     "code": "A0410",
@@ -64696,6 +64756,26 @@
     "teacher": "薛法藍",
     "times": [
       "五 / 6,7 / L 407"
+    ]
+  },
+  {
+    "source": "TFOAB.htm",
+    "dept_block": "TFOAB.歐語系法文組 DIVISION OF FRENCH, DEPARTMENT OF EUROPEAN LANGUAGES AND CULTURES",
+    "grade": "4",
+    "seq": "3180",
+    "code": "F0079",
+    "major": null,
+    "term_order": "0",
+    "class": "A",
+    "group_div": null,
+    "required": "選",
+    "credits": 2,
+    "group": "",
+    "title": "當代法國社會與文化",
+    "cap": 30,
+    "teacher": "鄭安群",
+    "times": [
+      "五 / 8,9 / L 407"
     ]
   },
   {
@@ -64756,6 +64836,26 @@
     "teacher": "康鈺珮",
     "times": [
       "三 / 1,2 / L 406"
+    ]
+  },
+  {
+    "source": "TFOAB.htm",
+    "dept_block": "TFOAB.歐語系法文組 DIVISION OF FRENCH, DEPARTMENT OF EUROPEAN LANGUAGES AND CULTURES",
+    "grade": "4",
+    "seq": "3176",
+    "code": "F0919",
+    "major": null,
+    "term_order": "0",
+    "class": "A",
+    "group_div": null,
+    "required": "選",
+    "credits": 2,
+    "group": "",
+    "title": "高級文法",
+    "cap": 50,
+    "teacher": "楊淑娟",
+    "times": [
+      "一 / 8,9 / B 706"
     ]
   },
   {
@@ -91423,7 +91523,7 @@
     "required": "選",
     "credits": 3,
     "group": "",
-    "title": "資料科學實務 選課請洽統計學系 ◇全時全職校外實習課程",
+    "title": "資料科學實務 選課請洽統計系 ◇全時全職校外實習課程",
     "cap": "",
     "teacher": "陳麗菁",
     "times": [
@@ -92676,7 +92776,7 @@
     "cap": "",
     "teacher": "林志娟",
     "times": [
-      "五 / 2,3,4 / B 605"
+      "五 / 2,3,4 / B 511"
     ]
   },
   {
@@ -93768,6 +93868,26 @@
     "times": [
       "二 / 2 / B 502",
       "二 / 6,7 / B 701"
+    ]
+  },
+  {
+    "source": "ULSXB.htm",
+    "dept_block": "ULSXB.統計系（日） DEPARTMENT OF STATISTICS AND DATA SCIENCE",
+    "grade": "4",
+    "seq": "3177",
+    "code": "M0191",
+    "major": null,
+    "term_order": "0",
+    "class": "P",
+    "group_div": null,
+    "required": "選",
+    "credits": 3,
+    "group": "",
+    "title": "抽樣調查 限大三以上重修同學選課，連續排課方便重修生修課",
+    "cap": 80,
+    "teacher": "陳麗菁",
+    "times": [
+      "五 / 2,3,4 / SG 321"
     ]
   },
   {
