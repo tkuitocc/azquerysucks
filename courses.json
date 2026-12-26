@@ -56170,6 +56170,26 @@
     "source": "TETIM.htm",
     "dept_block": "TETIM.電機碩士智慧物聯 MASTER’S PROGRAM, DIVISION OF ARTIFICIAL INTELLIGENCE AND INTERNET OF THINGS, DEPARTMENT OF ELECTRICAL AND COMPUTER ENGINEERING",
     "grade": "1",
+    "seq": "8522",
+    "code": "M0423",
+    "major": null,
+    "term_order": "0",
+    "class": "A",
+    "group_div": null,
+    "required": "選",
+    "credits": 3,
+    "group": "",
+    "title": "機器學習",
+    "cap": "",
+    "teacher": "待聘",
+    "times": [
+      "二 / 2,3,4 / B 116"
+    ]
+  },
+  {
+    "source": "TETIM.htm",
+    "dept_block": "TETIM.電機碩士智慧物聯 MASTER’S PROGRAM, DIVISION OF ARTIFICIAL INTELLIGENCE AND INTERNET OF THINGS, DEPARTMENT OF ELECTRICAL AND COMPUTER ENGINEERING",
+    "grade": "1",
     "seq": "8161",
     "code": "T1196",
     "major": null,
@@ -57926,6 +57946,26 @@
     "teacher": "丘建青",
     "times": [
       "三 / 2,3,4 / E 827"
+    ]
+  },
+  {
+    "source": "TETXD.htm",
+    "dept_block": "TETXD.電機系博士班 DOCTORAL PROGRAM, DEPARTMENT OF ELECTRICAL AND COMPUTER ENGINEERING",
+    "grade": "1",
+    "seq": "9098",
+    "code": "E2386",
+    "major": null,
+    "term_order": "0",
+    "class": "A",
+    "group_div": null,
+    "required": "選",
+    "credits": 3,
+    "group": "",
+    "title": "模糊系統",
+    "cap": "",
+    "teacher": "待聘",
+    "times": [
+      "四 / 7,8,9 / E 826"
     ]
   },
   {
@@ -64991,7 +65031,7 @@
     "required": "選",
     "credits": 2,
     "group": "",
-    "title": "口譯與ＡＩ應用",
+    "title": "口譯與ＡＩ應用 非中文母語者須具備HSK 第四級或TOCFL 第三級以上的程度。",
     "cap": 30,
     "teacher": "陳瑋靜",
     "times": [
@@ -69978,7 +70018,7 @@
     "cap": 175,
     "teacher": "黃詩婷",
     "times": [
-      "三 / 8,9 / B 616"
+      "三 / 8,9 / B 119"
     ]
   },
   {
@@ -92997,7 +93037,7 @@
     "cap": 70,
     "teacher": "鄭哲斌",
     "times": [
-      "三 / 9 / B 119",
+      "三 / 9 / B 708",
       "三 / 10 / B 113"
     ]
   },
