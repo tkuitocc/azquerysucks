@@ -7054,7 +7054,7 @@
     "group": "QE",
     "title": "德文（一） 需繳語言實習費。母語為德語者、歐語系德文組學生皆不得選修。",
     "cap": 55,
-    "teacher": "助教",
+    "teacher": "唐岱霞",
     "times": [
       "四 / 5 / L 101"
     ]
@@ -8512,7 +8512,7 @@
     "required": "必",
     "credits": 2,
     "group": "S",
-    "title": "公民文化",
+    "title": "公民文化 ◇全英語授課",
     "cap": 69,
     "teacher": "安娜",
     "times": [
@@ -14166,6 +14166,26 @@
     "source": "B05.htm",
     "dept_block": "TGUPB.體育興趣選項－日 PE BY INTEREST",
     "grade": "2",
+    "seq": "3184",
+    "code": "T9873",
+    "major": null,
+    "term_order": "2",
+    "class": "N",
+    "group_div": null,
+    "required": "必",
+    "credits": 1,
+    "group": "",
+    "title": "男、女生體育－籃球興趣班 田徑場旁籃球場(B2)，雨備游泳館N202 ◇全英語授課",
+    "cap": 60,
+    "teacher": "黃乙純",
+    "times": [
+      "三 / 3,4 /"
+    ]
+  },
+  {
+    "source": "B05.htm",
+    "dept_block": "TGUPB.體育興趣選項－日 PE BY INTEREST",
+    "grade": "2",
     "seq": "1656",
     "code": "T9874",
     "major": null,
@@ -16016,7 +16036,7 @@
     "credits": 1,
     "group": "",
     "title": "男、女生體育－籃球裁判興趣班 體育館7樓籃球場（A）",
-    "cap": 50,
+    "cap": 30,
     "teacher": "張弓弘",
     "times": [
       "二 / 7,8 /"
@@ -16786,6 +16806,66 @@
     "source": "B09.htm",
     "dept_block": "TGUPB.體育興趣選項－日 PE BY INTEREST",
     "grade": "1",
+    "seq": "3181",
+    "code": "T9873",
+    "major": null,
+    "term_order": "0",
+    "class": "AS",
+    "group_div": null,
+    "required": "必",
+    "credits": 1,
+    "group": "",
+    "title": "男、女生體育－籃球興趣班 田徑場旁籃球場(B2),雨備游泳館N202",
+    "cap": 65,
+    "teacher": "黃乙純",
+    "times": [
+      "二 / 3,4 /"
+    ]
+  },
+  {
+    "source": "B09.htm",
+    "dept_block": "TGUPB.體育興趣選項－日 PE BY INTEREST",
+    "grade": "1",
+    "seq": "3182",
+    "code": "T9873",
+    "major": null,
+    "term_order": "0",
+    "class": "AT",
+    "group_div": null,
+    "required": "必",
+    "credits": 1,
+    "group": "",
+    "title": "男、女生體育－籃球興趣班 五虎崗籃球場(B3-B4),雨備游泳館N201",
+    "cap": 60,
+    "teacher": "黃乙純",
+    "times": [
+      "二 / 7,8 /"
+    ]
+  },
+  {
+    "source": "B09.htm",
+    "dept_block": "TGUPB.體育興趣選項－日 PE BY INTEREST",
+    "grade": "1",
+    "seq": "3183",
+    "code": "T9873",
+    "major": null,
+    "term_order": "0",
+    "class": "AU",
+    "group_div": null,
+    "required": "必",
+    "credits": 1,
+    "group": "",
+    "title": "男、女生體育－籃球興趣班 田徑場旁籃球場(B2),雨備游泳館N202",
+    "cap": 65,
+    "teacher": "黃乙純",
+    "times": [
+      "四 / 9,10 /"
+    ]
+  },
+  {
+    "source": "B09.htm",
+    "dept_block": "TGUPB.體育興趣選項－日 PE BY INTEREST",
+    "grade": "1",
     "seq": "1579",
     "code": "T9874",
     "major": null,
@@ -17255,7 +17335,7 @@
     "required": "必",
     "credits": 1,
     "group": "",
-    "title": "男、女生體育－網球興趣班 網球場,雨備第1周體育館地下1樓武術室，其他周次SG245",
+    "title": "男、女生體育－網球興趣班 網球場,雨備SG245",
     "cap": 45,
     "teacher": "張嘉雄",
     "times": [
@@ -21987,7 +22067,7 @@
     "cap": 60,
     "teacher": "黃佳媛",
     "times": [
-      "三 / 3,4 / ED 305"
+      "三 / 8,9 / ED 305"
     ]
   },
   {
@@ -26934,7 +27014,7 @@
     "cap": "",
     "teacher": "朱留",
     "times": [
-      "四 / 3,4 / T 702"
+      "四 / 4,5 / E 805"
     ]
   },
   {
@@ -27546,8 +27626,8 @@
     "cap": 80,
     "teacher": "尤靜華",
     "times": [
-      "一 / 1,2 / B 116",
-      "一 / 4 / B 116"
+      "一 / 1,2 / B 706",
+      "一 / 4 / B 706"
     ]
   },
   {
@@ -29684,7 +29764,7 @@
     "group": "QE",
     "title": "德文（一） 需繳語言實習費。母語為德語者、歐語系德文組學生皆不得選修。",
     "cap": 55,
-    "teacher": "助教",
+    "teacher": "唐岱霞",
     "times": [
       "四 / 5 / L 101"
     ]
@@ -30096,7 +30176,7 @@
     "teacher": "紀珊如",
     "times": [
       "一 / 6,7 / T 701",
-      "一 / 9 / T 701"
+      "一 / 9 / T 605"
     ]
   },
   {
@@ -64895,7 +64975,7 @@
     "cap": 50,
     "teacher": "楊淑娟",
     "times": [
-      "一 / 8,9 / B 706"
+      "一 / 8,9 / T 701"
     ]
   },
   {
