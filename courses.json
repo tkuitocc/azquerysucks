@@ -14186,6 +14186,26 @@
     "source": "B05.htm",
     "dept_block": "TGUPB.體育興趣選項－日 PE BY INTEREST",
     "grade": "2",
+    "seq": "3195",
+    "code": "T9873",
+    "major": null,
+    "term_order": "2",
+    "class": "O",
+    "group_div": null,
+    "required": "必",
+    "credits": 1,
+    "group": "",
+    "title": "男、女生體育－籃球興趣班 體育館7樓籃球場",
+    "cap": 60,
+    "teacher": "體育待聘",
+    "times": [
+      "四 / 9,10 /"
+    ]
+  },
+  {
+    "source": "B05.htm",
+    "dept_block": "TGUPB.體育興趣選項－日 PE BY INTEREST",
+    "grade": "2",
     "seq": "1656",
     "code": "T9874",
     "major": null,
@@ -14380,6 +14400,26 @@
     "teacher": "蕭淑芬",
     "times": [
       "四 / 3,4 / SG 322"
+    ]
+  },
+  {
+    "source": "B05.htm",
+    "dept_block": "TGUPB.體育興趣選項－日 PE BY INTEREST",
+    "grade": "2",
+    "seq": "3196",
+    "code": "T9874",
+    "major": null,
+    "term_order": "2",
+    "class": "K",
+    "group_div": null,
+    "required": "必",
+    "credits": 1,
+    "group": "",
+    "title": "男、女生體育－桌球興趣班 體育館SG322桌球室 ◇全英語授課",
+    "cap": 60,
+    "teacher": "體育待聘",
+    "times": [
+      "五 / 3,4 / SG 322"
     ]
   },
   {
@@ -14600,6 +14640,26 @@
     "teacher": "李維仁",
     "times": [
       "二 / 3,4 /"
+    ]
+  },
+  {
+    "source": "B05.htm",
+    "dept_block": "TGUPB.體育興趣選項－日 PE BY INTEREST",
+    "grade": "2",
+    "seq": "3197",
+    "code": "T9875",
+    "major": null,
+    "term_order": "2",
+    "class": "L",
+    "group_div": null,
+    "required": "必",
+    "credits": 1,
+    "group": "",
+    "title": "男、女生體育－羽球興趣班 學生活動中心",
+    "cap": 45,
+    "teacher": "體育待聘",
+    "times": [
+      "三 / 7,8 /"
     ]
   },
   {
@@ -15766,6 +15826,46 @@
     "source": "B05.htm",
     "dept_block": "TGUPB.體育興趣選項－日 PE BY INTEREST",
     "grade": "2",
+    "seq": "3198",
+    "code": "U5030",
+    "major": null,
+    "term_order": "2",
+    "class": "A",
+    "group_div": null,
+    "required": "必",
+    "credits": 1,
+    "group": "",
+    "title": "男、女生體育－足球興趣班 操場，雨天游泳館N204 ◇全英語授課",
+    "cap": 60,
+    "teacher": "體育待聘",
+    "times": [
+      "一 / 9,10 /"
+    ]
+  },
+  {
+    "source": "B05.htm",
+    "dept_block": "TGUPB.體育興趣選項－日 PE BY INTEREST",
+    "grade": "2",
+    "seq": "3199",
+    "code": "U5030",
+    "major": null,
+    "term_order": "2",
+    "class": "B",
+    "group_div": null,
+    "required": "必",
+    "credits": 1,
+    "group": "",
+    "title": "男、女生體育－足球興趣班 操場，雨天游泳館N204",
+    "cap": 60,
+    "teacher": "體育待聘",
+    "times": [
+      "四 / 9,10 /"
+    ]
+  },
+  {
+    "source": "B05.htm",
+    "dept_block": "TGUPB.體育興趣選項－日 PE BY INTEREST",
+    "grade": "2",
     "seq": "1735",
     "code": "U5032",
     "major": null,
@@ -16446,6 +16546,46 @@
     "source": "B09.htm",
     "dept_block": "TGUPB.體育興趣選項－日 PE BY INTEREST",
     "grade": "1",
+    "seq": "3188",
+    "code": "T9872",
+    "major": null,
+    "term_order": "0",
+    "class": "N",
+    "group_div": null,
+    "required": "必",
+    "credits": 1,
+    "group": "",
+    "title": "男、女生體育－排球興趣班 五虎崗排球場(V2+V3),雨備游泳館N202",
+    "cap": 60,
+    "teacher": "黃志成",
+    "times": [
+      "二 / 7,8 /"
+    ]
+  },
+  {
+    "source": "B09.htm",
+    "dept_block": "TGUPB.體育興趣選項－日 PE BY INTEREST",
+    "grade": "1",
+    "seq": "3189",
+    "code": "T9872",
+    "major": null,
+    "term_order": "0",
+    "class": "O",
+    "group_div": null,
+    "required": "必",
+    "credits": 1,
+    "group": "",
+    "title": "男、女生體育－排球興趣班 五虎崗排球場(V2+V3),雨備游泳館N201",
+    "cap": 60,
+    "teacher": "陳志成",
+    "times": [
+      "二 / 1,2 /"
+    ]
+  },
+  {
+    "source": "B09.htm",
+    "dept_block": "TGUPB.體育興趣選項－日 PE BY INTEREST",
+    "grade": "1",
     "seq": "1561",
     "code": "T9873",
     "major": null,
@@ -16855,11 +16995,31 @@
     "required": "必",
     "credits": 1,
     "group": "",
-    "title": "男、女生體育－籃球興趣班 田徑場旁籃球場(B2),雨備游泳館N202",
+    "title": "男、女生體育－籃球興趣班 五虎崗籃球場(B3+B4),雨備游泳館N204",
     "cap": 65,
     "teacher": "黃乙純",
     "times": [
       "四 / 9,10 /"
+    ]
+  },
+  {
+    "source": "B09.htm",
+    "dept_block": "TGUPB.體育興趣選項－日 PE BY INTEREST",
+    "grade": "1",
+    "seq": "3190",
+    "code": "T9873",
+    "major": null,
+    "term_order": "0",
+    "class": "AV",
+    "group_div": null,
+    "required": "必",
+    "credits": 1,
+    "group": "",
+    "title": "男、女生體育－籃球興趣班 五虎崗籃球場(B3+B4),雨備游泳館N204",
+    "cap": 60,
+    "teacher": "陳天賜",
+    "times": [
+      "三 / 9,10 /"
     ]
   },
   {
@@ -17000,6 +17160,26 @@
     "teacher": "葉芃",
     "times": [
       "四 / 1,2 / SG 322"
+    ]
+  },
+  {
+    "source": "B09.htm",
+    "dept_block": "TGUPB.體育興趣選項－日 PE BY INTEREST",
+    "grade": "1",
+    "seq": "3191",
+    "code": "T9874",
+    "major": null,
+    "term_order": "0",
+    "class": "H",
+    "group_div": null,
+    "required": "必",
+    "credits": 1,
+    "group": "",
+    "title": "男、女生體育－桌球興趣班 體育館SG322桌球室",
+    "cap": 70,
+    "teacher": "體育待聘",
+    "times": [
+      "三 / 9,10 / SG 322"
     ]
   },
   {
@@ -17200,6 +17380,46 @@
     "teacher": "陳俊樺",
     "times": [
       "五 / 3,4 /"
+    ]
+  },
+  {
+    "source": "B09.htm",
+    "dept_block": "TGUPB.體育興趣選項－日 PE BY INTEREST",
+    "grade": "1",
+    "seq": "3192",
+    "code": "T9880",
+    "major": null,
+    "term_order": "0",
+    "class": "B",
+    "group_div": null,
+    "required": "必",
+    "credits": 1,
+    "group": "",
+    "title": "男、女生體育－柔道防身術 體育館地下1樓武術室 ◇全英語授課",
+    "cap": 50,
+    "teacher": "體育待聘",
+    "times": [
+      "五 / 1,2 /"
+    ]
+  },
+  {
+    "source": "B09.htm",
+    "dept_block": "TGUPB.體育興趣選項－日 PE BY INTEREST",
+    "grade": "1",
+    "seq": "3193",
+    "code": "T9880",
+    "major": null,
+    "term_order": "0",
+    "class": "C",
+    "group_div": null,
+    "required": "必",
+    "credits": 1,
+    "group": "",
+    "title": "男、女生體育－柔道防身術 體育館地下1樓武術室",
+    "cap": 50,
+    "teacher": "體育待聘",
+    "times": [
+      "五 / 7,8 /"
     ]
   },
   {
@@ -17626,6 +17846,26 @@
     "source": "B09.htm",
     "dept_block": "TGUPB.體育興趣選項－日 PE BY INTEREST",
     "grade": "1",
+    "seq": "3194",
+    "code": "U5030",
+    "major": null,
+    "term_order": "0",
+    "class": "A",
+    "group_div": null,
+    "required": "必",
+    "credits": 1,
+    "group": "",
+    "title": "男、女生體育－足球興趣班 操場，雨天游泳館N202 ◇全英語授課",
+    "cap": 60,
+    "teacher": "體育待聘",
+    "times": [
+      "四 / 3,4 /"
+    ]
+  },
+  {
+    "source": "B09.htm",
+    "dept_block": "TGUPB.體育興趣選項－日 PE BY INTEREST",
+    "grade": "1",
     "seq": "1617",
     "code": "U5034",
     "major": null,
@@ -17695,7 +17935,7 @@
     "required": "選",
     "credits": 3,
     "group": "",
-    "title": "人工智慧倫理 TAICA課程，請至https://taicatw.net/115學年度下學期開設課程清單/網頁查詢。收校級mail修課訊息。 ◇遠距同步課程",
+    "title": "人工智慧倫理 TAICA課程，請至https://taicatw.net/115學年度下學期開設課程清單/查詢。收校級mail修課訊息。 ◇遠距同步課程",
     "cap": 100,
     "teacher": "甘偵蓉",
     "times": [
@@ -19077,7 +19317,7 @@
     "group": "A",
     "title": "數據科學與應用 榮譽學程進階專業課程，限符合資格者修習",
     "cap": "",
-    "teacher": "待聘",
+    "teacher": "黃子嘉",
     "times": [
       "四 / 3,4 / E 101a"
     ]
@@ -19417,7 +19657,7 @@
     "required": "選",
     "credits": 3,
     "group": "",
-    "title": "機率與統計 TAICA課程，請至https://taicatw.net/115學年度下學期開設課程清單/網頁查詢。收校級mail修課訊息。 ◇遠距收播外校課程",
+    "title": "機率與統計 TAICA課程，請至https://taicatw.net/115學年度下學期開設課程清單/查詢。收校級mail修課訊息。 ◇遠距收播外校課程",
     "cap": 100,
     "teacher": "葉丙成",
     "times": [
@@ -20124,7 +20364,7 @@
     "cap": "",
     "teacher": "涂敏芬",
     "times": [
-      "二 / 6,7 / B 115"
+      "二 / 6,7 / L 302"
     ]
   },
   {
@@ -22067,7 +22307,7 @@
     "cap": 60,
     "teacher": "黃佳媛",
     "times": [
-      "三 / 8,9 / ED 305"
+      "三 / 7,8 / ED 305"
     ]
   },
   {
@@ -30131,7 +30371,7 @@
     "credits": 3,
     "group": "",
     "title": "葡萄酒及酒莊觀光入門 ◇全英語授課",
-    "cap": 80,
+    "cap": 40,
     "teacher": "紀珊如",
     "times": [
       "五 / 8,9,10 / T 109"
@@ -38343,7 +38583,7 @@
     "group": "",
     "title": "ＡＩ融入華語教學實踐專題",
     "cap": "",
-    "teacher": "游靜宜,李國印",
+    "teacher": "李國印,游靜宜",
     "times": [
       "二 / 3 / T 505",
       "二 / 4 / T 505"
@@ -41179,6 +41419,26 @@
     "source": "TDJBM.htm",
     "dept_block": "TDJBM.教設系課程碩班 MASTER’S PROGRAM IN CURRICULUM AND INSTRUCTION, DEPARTMENT OF EDUCATION AND FUTURES DESIGN",
     "grade": "1",
+    "seq": "8053",
+    "code": "D0922",
+    "major": null,
+    "term_order": "0",
+    "class": "A",
+    "group_div": null,
+    "required": "選",
+    "credits": 3,
+    "group": "",
+    "title": "創新實驗教育課程研究",
+    "cap": "",
+    "teacher": "陳麗華",
+    "times": [
+      "一 / 8,9,10 /"
+    ]
+  },
+  {
+    "source": "TDJBM.htm",
+    "dept_block": "TDJBM.教設系課程碩班 MASTER’S PROGRAM IN CURRICULUM AND INSTRUCTION, DEPARTMENT OF EDUCATION AND FUTURES DESIGN",
+    "grade": "1",
     "seq": "8054",
     "code": "T0081",
     "major": null,
@@ -41675,7 +41935,7 @@
     "cap": 175,
     "teacher": "陳錫珍",
     "times": [
-      "二 / 7,8 / L 302"
+      "二 / 7,8 / L 212"
     ]
   },
   {
@@ -67293,7 +67553,7 @@
     "group": "",
     "title": "數據分析",
     "cap": 63,
-    "teacher": "ＡＩ待聘",
+    "teacher": "黃子嘉",
     "times": [
       "二 / 4 / E 310",
       "三 / 1,2 / E 307"
@@ -67903,7 +68163,7 @@
     "group": "",
     "title": "人工智慧實務",
     "cap": 63,
-    "teacher": "ＡＩ待聘",
+    "teacher": "黃子嘉",
     "times": [
       "二 / 6,7 / E 412",
       "二 / 10 / E 402"
@@ -68168,7 +68428,7 @@
     "group": "",
     "title": "社群媒體分析",
     "cap": 70,
-    "teacher": "ＡＩ待聘",
+    "teacher": "黃子嘉",
     "times": [
       "三 / 3,4 / B 216"
     ]
@@ -69836,7 +70096,7 @@
     "group": "",
     "title": "中級會計學（一） 重修班，先修科目為會計學進階(40分以上)，需搭配同科目習作課。",
     "cap": 100,
-    "teacher": "會計待聘",
+    "teacher": "張志揚",
     "times": [
       "二 / 2,3,4 / L 201"
     ]
@@ -69956,7 +70216,7 @@
     "group": "",
     "title": "租稅申報實務",
     "cap": 175,
-    "teacher": "會計待聘",
+    "teacher": "張志揚",
     "times": [
       "三 / 8,9,10 / G 315"
     ]
@@ -69996,7 +70256,7 @@
     "group": "",
     "title": "中級會計學（一）習作 本課程不列入畢業學分，需搭配同一班級的正課課程，不可單獨選修。",
     "cap": 100,
-    "teacher": "會計待聘",
+    "teacher": "張志揚",
     "times": [
       "二 / 9 / B 613"
     ]
@@ -71103,7 +71363,7 @@
     "group": "",
     "title": "記帳相關法規",
     "cap": 175,
-    "teacher": "會計待聘",
+    "teacher": "張志揚",
     "times": [
       "四 / 1,2 / B 506"
     ]
@@ -75230,7 +75490,7 @@
     "required": "選",
     "credits": 2,
     "group": "",
-    "title": "新興產業發展專題",
+    "title": "新興產業發展專題 限本系生",
     "cap": 120,
     "teacher": "吳坤山",
     "times": [
@@ -77284,7 +77544,7 @@
     "group": "",
     "title": "總體經濟學",
     "cap": 85,
-    "teacher": "蔡政言",
+    "teacher": "待聘",
     "times": [
       "二 / 10 / B 428",
       "三 / 8,9 / L 413"
@@ -81458,6 +81718,26 @@
     "source": "TLOXB.htm",
     "dept_block": "TLOXB.風保系（日） DEPARTMENT OF RISK MANAGEMENT AND INSURANCE",
     "grade": "2",
+    "seq": "3185",
+    "code": "B1464",
+    "major": null,
+    "term_order": "0",
+    "class": "P",
+    "group_div": null,
+    "required": "選",
+    "credits": 2,
+    "group": "",
+    "title": "保險行銷",
+    "cap": 120,
+    "teacher": "待聘",
+    "times": [
+      "三 / 9,10 / B 616"
+    ]
+  },
+  {
+    "source": "TLOXB.htm",
+    "dept_block": "TLOXB.風保系（日） DEPARTMENT OF RISK MANAGEMENT AND INSURANCE",
+    "grade": "2",
     "seq": "2360",
     "code": "M0142",
     "major": null,
@@ -81764,6 +82044,27 @@
     "source": "TLOXB.htm",
     "dept_block": "TLOXB.風保系（日） DEPARTMENT OF RISK MANAGEMENT AND INSURANCE",
     "grade": "3",
+    "seq": "3186",
+    "code": "B1468",
+    "major": null,
+    "term_order": "0",
+    "class": "P",
+    "group_div": null,
+    "required": "選",
+    "credits": 3,
+    "group": "",
+    "title": "個人理財規劃",
+    "cap": 120,
+    "teacher": "待聘",
+    "times": [
+      "三 / 7 / B 615",
+      "四 / 8,9 / B 609"
+    ]
+  },
+  {
+    "source": "TLOXB.htm",
+    "dept_block": "TLOXB.風保系（日） DEPARTMENT OF RISK MANAGEMENT AND INSURANCE",
+    "grade": "3",
     "seq": "2372",
     "code": "B1725",
     "major": null,
@@ -81881,6 +82182,26 @@
     "times": [
       "五 / 1,2 / L 303",
       "五 / 3,4 / L 303"
+    ]
+  },
+  {
+    "source": "TLOXB.htm",
+    "dept_block": "TLOXB.風保系（日） DEPARTMENT OF RISK MANAGEMENT AND INSURANCE",
+    "grade": "4",
+    "seq": "3187",
+    "code": "B1786",
+    "major": null,
+    "term_order": "0",
+    "class": "P",
+    "group_div": null,
+    "required": "選",
+    "credits": 2,
+    "group": "",
+    "title": "保險新商品規劃",
+    "cap": 120,
+    "teacher": "待聘",
+    "times": [
+      "四 / 5,6 / B 606"
     ]
   },
   {
@@ -94003,7 +94324,7 @@
     "required": "選",
     "credits": 3,
     "group": "",
-    "title": "抽樣調查 限大三以上重修同學選課，連續排課方便重修生修課",
+    "title": "抽樣調查 限大三以上重修同學選課",
     "cap": 80,
     "teacher": "陳麗菁",
     "times": [
